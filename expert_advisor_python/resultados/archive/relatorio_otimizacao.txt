@@ -1,0 +1,370 @@
+================================================================================
+RELATÓRIO DE OTIMIZAÇÃO MULTI-PERÍODO
+================================================================================
+Data/Hora de Execução: 2025-12-02 09:10:18
+Total de Períodos Analisados: 9
+Total de Combinações Testadas: 36
+
+================================================================================
+MELHORES RESULTADOS POR PERÍODO
+================================================================================
+
+--------------------------------------------------------------------------------
+PERÍODO: All Trading Hours
+Horário: 09:00 - 17:55
+Descrição: Full trading day (09:00 - 18:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 1838.00
+     Profit Factor: 4.66
+     Trades: 65
+     Win Rate: 92.31%
+     Lucro Médio: R$ 28.28
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X10_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 5.14
+     Lucro: R$ 1720.00
+     Trades: 61
+     Win Rate: 91.80%
+     Lucro Médio: R$ 28.20
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⏱️  Tempo de Execução: 5.30 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Pre-Opening
+Horário: 09:00 - 09:55
+Descrição: Pre-opening period (09:00 - 10:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 974.00
+     Profit Factor: 99.90
+     Trades: 14
+     Win Rate: 100.00%
+     Lucro Médio: R$ 69.57
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X10_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 99.90
+     Lucro: R$ 974.00
+     Trades: 14
+     Win Rate: 100.00%
+     Lucro Médio: R$ 69.57
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X10_GRID
+
+  ⏱️  Tempo de Execução: 5.30 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Opening
+Horário: 10:00 - 11:55
+Descrição: Opening period (10:00 - 12:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 563.00
+     Profit Factor: 1.62
+     Trades: 37
+     Win Rate: 86.49%
+     Lucro Médio: R$ 15.22
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X10_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 1.64
+     Lucro: R$ 546.00
+     Trades: 32
+     Win Rate: 78.12%
+     Lucro Médio: R$ 17.06
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⏱️  Tempo de Execução: 5.30 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Afternoon
+Horário: 12:00 - 15:55
+Descrição: Afternoon period (12:00 - 16:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 419.00
+     Profit Factor: 1.45
+     Trades: 51
+     Win Rate: 82.35%
+     Lucro Médio: R$ 8.22
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 35.0
+       • Grid_Mult: X12_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 1.45
+     Lucro: R$ 419.00
+     Trades: 51
+     Win Rate: 82.35%
+     Lucro Médio: R$ 8.22
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 35.0
+       • Grid_Mult: X12_GRID
+
+  ⏱️  Tempo de Execução: 5.42 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Closing
+Horário: 15:00 - 17:55
+Descrição: Closing period (15:00 - 18:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ -34.00
+     Profit Factor: 0.95
+     Trades: 49
+     Win Rate: 71.43%
+     Lucro Médio: R$ -0.69
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 0.95
+     Lucro: R$ -38.00
+     Trades: 55
+     Win Rate: 72.73%
+     Lucro Médio: R$ -0.69
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X10_GRID
+
+  ⏱️  Tempo de Execução: 5.44 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Custom1
+Horário: 10:00 - 15:55
+Descrição: Custom period (10:00 - 16:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 1139.00
+     Profit Factor: 1.65
+     Trades: 92
+     Win Rate: 81.52%
+     Lucro Médio: R$ 12.38
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 1.65
+     Lucro: R$ 1139.00
+     Trades: 92
+     Win Rate: 81.52%
+     Lucro Médio: R$ 12.38
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⏱️  Tempo de Execução: 5.48 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Custom2
+Horário: 10:00 - 14:55
+Descrição: Custom period (10:00 - 15:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 1453.00
+     Profit Factor: 2.24
+     Trades: 77
+     Win Rate: 83.12%
+     Lucro Médio: R$ 18.87
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 2.24
+     Lucro: R$ 1453.00
+     Trades: 77
+     Win Rate: 83.12%
+     Lucro Médio: R$ 18.87
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⏱️  Tempo de Execução: 5.42 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Custom3
+Horário: 11:00 - 15:55
+Descrição: Custom period (11:00 - 16:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 184.00
+     Profit Factor: 1.11
+     Trades: 75
+     Win Rate: 80.00%
+     Lucro Médio: R$ 2.45
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 1.11
+     Lucro: R$ 184.00
+     Trades: 75
+     Win Rate: 80.00%
+     Lucro Médio: R$ 2.45
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⏱️  Tempo de Execução: 5.45 minutos
+
+--------------------------------------------------------------------------------
+PERÍODO: Custom4
+Horário: 11:00 - 14:55
+Descrição: Custom period (11:00 - 15:00)
+
+  📊 MELHOR LUCRO LÍQUIDO:
+     Lucro: R$ 498.00
+     Profit Factor: 1.45
+     Trades: 60
+     Win Rate: 81.67%
+     Lucro Médio: R$ 8.30
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⚡ MELHOR PROFIT FACTOR:
+     Profit Factor: 1.45
+     Lucro: R$ 498.00
+     Trades: 60
+     Win Rate: 81.67%
+     Lucro Médio: R$ 8.30
+
+     Parâmetros Otimizados:
+       • Mult_TP: 0.8
+       • Lucro_Min: 10.0
+       • Score_In: 25.0
+       • Grid_Mult: X12_GRID
+
+  ⏱️  Tempo de Execução: 5.37 minutos
+
+================================================================================
+MELHORES RESULTADOS GERAIS (TODOS OS PERÍODOS)
+================================================================================
+
+🏆 MELHOR LUCRO LÍQUIDO (GERAL):
+   Período: All Trading Hours
+   Horário: 09:00 - 17:55
+   Lucro: R$ 1838.00
+   Profit Factor: 4.66
+   Trades: 65
+   Win Rate: 92.31%
+   Lucro Médio: R$ 28.28
+
+   Parâmetros Otimizados:
+     • Mult_TP: 0.8
+     • Lucro_Min: 10.0
+     • Score_In: 25.0
+     • Grid_Mult: X10_GRID
+
+⭐ MELHOR PROFIT FACTOR (GERAL):
+   Período: Pre-Opening
+   Horário: 09:00 - 09:55
+   Profit Factor: 99.90
+   Lucro: R$ 974.00
+   Trades: 14
+   Win Rate: 100.00%
+   Lucro Médio: R$ 69.57
+
+   Parâmetros Otimizados:
+     • Mult_TP: 0.8
+     • Lucro_Min: 10.0
+     • Score_In: 25.0
+     • Grid_Mult: X10_GRID
+
+================================================================================
+ANÁLISE COMPARATIVA
+================================================================================
+
+📈 RESUMO:
+   • Período com maior lucro: All Trading Hours
+   • Período com melhor eficiência (PF): Pre-Opening
+
+🏅 RANKING DE PERÍODOS POR LUCRO:
+   🥇 All Trading Hours: R$ 1838.00
+   🥈 Custom2: R$ 1453.00
+   🥉 Custom1: R$ 1139.00
+   4. Pre-Opening: R$ 974.00
+   5. Opening: R$ 563.00
+   6. Custom4: R$ 498.00
+   7. Afternoon: R$ 419.00
+   8. Custom3: R$ 184.00
+   9. Closing: R$ -34.00
+
+================================================================================
+TEMPO DE EXECUÇÃO
+================================================================================
+Tempo Total: 0h 48m 29.12s (2909.12 segundos)
+Tempo Médio por Período: 5.39 minutos
+
+================================================================================
+FIM DO RELATÓRIO
+================================================================================

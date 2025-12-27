@@ -1,0 +1,5 @@
+Period,Period_Key,Inicio_OP,Limite_OP,Mult_TP,Lucro_Min,Score_In,Grid_Mult,Lucro_Liquido,Trades,Win_Rate,Avg_Profit,Profit_Factor
+Pre-Opening,pre_opening,09:00,09:55,0.8,10.0,25.0,X10_GRID,974.0,14,100.0,69.57142857142857,99.9
+Pre-Opening,pre_opening,09:00,09:55,0.8,10.0,25.0,X12_GRID,756.0,14,100.0,54.0,99.9
+Pre-Opening,pre_opening,09:00,09:55,0.8,10.0,35.0,X10_GRID,351.0,7,100.0,50.142857142857146,99.9
+Pre-Opening,pre_opening,09:00,09:55,0.8,10.0,35.0,X12_GRID,306.0,6,100.0,51.0,99.9

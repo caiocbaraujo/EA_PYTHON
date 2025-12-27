@@ -1,0 +1,2 @@
+bt_index,mt5_index,bt_entry_time,mt5_entry_time,entry_time_diff_minutes,bt_exit_time,mt5_exit_time,exit_time_diff_minutes,bt_entry_price,mt5_entry_price,entry_price_diff,bt_exit_price,mt5_exit_price,exit_price_diff,bt_volume,mt5_volume,volume_diff,bt_profit,mt5_profit,profit_diff,profit_diff_pct,type,match_score
+0,1,2025-12-23 10:49:00,2025-12-23 10:49:19,-0.31666666666666665,2025-12-23 11:03:00,2025-12-23 10:50:12,12.8,162280.0,162290.0,-10.0,162545,162345,200,1,1,0,53.0,11,42.0,381.8181818181818,LONG,1.3166666666666667

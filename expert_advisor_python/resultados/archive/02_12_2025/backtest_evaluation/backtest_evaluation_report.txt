@@ -1,0 +1,61 @@
+======================================================================
+COMPREHENSIVE BACKTEST EVALUATION REPORT
+======================================================================
+
+Generated: 2025-12-03 01:17:24
+
+PARAMETERS USED:
+----------------------------------------------------------------------
+Mult_TP: 8.0
+Lucro_Min: 10.0
+Score_C_In: 25.0
+Score_V_In: 25.0
+Score_C_Out: 15.0
+Score_V_Out: 15.0
+Grid_Multiplier: X12_GRID
+Trading Hours: 10:10 - 17:55
+
+PERFORMANCE METRICS:
+----------------------------------------------------------------------
+Total Trades: 123
+Winning Trades: 99
+Losing Trades: 24
+Win Rate: 80.49%
+
+Total Profit: R$ 1788.00
+Gross Profit: R$ 3851.00
+Gross Loss: R$ 2063.00
+Profit Factor: 1.87
+
+Average Profit per Trade: R$ 14.54
+Average Win: R$ 38.90
+Average Loss: R$ -85.96
+
+Largest Win: R$ 162.00
+Largest Loss: R$ -565.00
+
+Max Consecutive Wins: 19
+Max Consecutive Losses: 3
+
+Average Trade Duration: 17.83 minutes
+Median Trade Duration: 13.00 minutes
+
+Max Drawdown: R$ -633.00 (-35.40%)
+Recovery Factor: 2.82
+Sharpe Ratio: 2.95
+
+======================================================================
+DAILY ANALYSIS SUMMARY:
+----------------------------------------------------------------------
+Total Trading Days: 6
+Best Day: R$ 891.00
+Worst Day: R$ -231.00
+Average Daily Profit: R$ 298.00
+Profitable Days: 4
+Losing Days: 2
+
+======================================================================
+HOURLY ANALYSIS SUMMARY:
+----------------------------------------------------------------------
+Best Hour: 10h - R$ 1211.00 (22 trades)
+Worst Hour: 11h - R$ -536.00 (16 trades)

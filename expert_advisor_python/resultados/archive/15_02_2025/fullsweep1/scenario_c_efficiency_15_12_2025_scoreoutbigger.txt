@@ -1,0 +1,19 @@
+================================================================================
+DESCRIÇÃO DA OTIMIZAÇÃO - SCENARIO C EFFICIENCY
+================================================================================
+Data/Hora de Execução: 2025-12-19 01:32:28
+Última Data no Dataset: 15/12/2025
+
+Estratégia: Maximizar Profit Factor (qualidade + seleção)
+
+Parâmetros Testados:
+  • Mult_TP: 0.4, 0.8
+  • Lucro_Min: 5.0, 10.0, 15.0, 20.0 R$
+  • Score_In: 40.0, 45.0
+  • Score_Out: 35.0, 40.0, 45.0, 50.0
+  • Grid_Mult: X12_GRID, X15_GRID
+
+Total de Combinações: 128
+Horário de Operação: 10:30 - 14:55
+
+================================================================================

@@ -1,0 +1,70 @@
+======================================================================
+COMPREHENSIVE BACKTEST EVALUATION REPORT
+======================================================================
+
+Generated: 2025-12-26 20:46:04
+
+PARAMETERS USED:
+----------------------------------------------------------------------
+Mult_TP: 0.4
+Lucro_Min: 10.0
+Score_C_In: 35.0
+Score_V_In: 35.0
+Score_C_Out: 15.0
+Score_V_Out: 15.0
+Grid_Multiplier: X12_GRID
+Trading Hours: 10:48 - 17:55
+
+PERFORMANCE METRICS:
+----------------------------------------------------------------------
+Total Trades: 21
+Winning Trades: 15
+Losing Trades: 6
+Win Rate: 71.43%
+
+Total Profit: R$ -27.00
+Gross Profit: R$ 535.00
+Gross Loss: R$ 562.00
+Profit Factor: 0.95
+
+Average Profit per Trade: R$ -1.29
+Average Win: R$ 35.67
+Average Loss: R$ -93.67
+
+Largest Win: R$ 60.00
+Largest Loss: R$ -270.00
+
+Max Consecutive Wins: 10
+Max Consecutive Losses: 3
+
+Average Trade Duration: 18.19 minutes
+Median Trade Duration: 14.00 minutes
+
+Max Drawdown: R$ -440.00 (-830.19%)
+Recovery Factor: 0.06
+Sharpe Ratio: -0.26
+
+======================================================================
+DAILY ANALYSIS SUMMARY:
+----------------------------------------------------------------------
+Total Trading Days: 2
+Best Day: R$ 245.00
+Worst Day: R$ -272.00
+Average Daily Profit: R$ -13.50
+Profitable Days: 1
+Losing Days: 1
+
+Maximum Profit Reached Per Day (Runner Up - Resets Each Day):
+  Highest Daily Peak: R$ 245.00
+  Average Daily Peak: R$ 149.00
+  Lowest Daily Peak: R$ 53.00
+  Median Daily Peak: R$ 149.00
+  Standard Deviation: R$ 135.76
+  Kurtosis: N/A (insufficient data)
+  Skewness (Asymmetry): N/A (insufficient data)
+
+======================================================================
+HOURLY ANALYSIS SUMMARY:
+----------------------------------------------------------------------
+Best Hour: 14h - R$ 149.00 (3 trades)
+Worst Hour: 11h - R$ -207.00 (3 trades)

@@ -1,0 +1,111 @@
+======================================================================
+SCORE DISTRIBUTION ANALYSIS REPORT
+======================================================================
+
+DATA STATISTICS
+----------------------------------------------------------------------
+Total Samples: 4,300
+Mean: 30.2082
+Std: 20.1331
+Median: 27.2727
+Min: 0.0000
+Max: 90.9091
+25th Percentile: 13.6364
+75th Percentile: 40.9091
+Skewness: 0.9224
+Kurtosis: 0.0353
+
+DISTRIBUTION FITS (Maximum Likelihood Estimation)
+----------------------------------------------------------------------
+
+BETA Distribution:
+  Parameters: alpha=0.9476, beta=1.8081
+  AIC: -1414.3366
+  BIC: -1388.8711
+  Log-Likelihood: 711.1683
+  Raw Parameters: (0.9476459184395031, 1.808103288182997, 0, 1)
+
+CHISQUARED Distribution:
+  Parameters: df=3.2935
+  AIC: 35701.6930
+  BIC: 35720.7921
+  Log-Likelihood: -17847.8465
+  Raw Parameters: (3.293517575693061, 4.136883825318975, 8.05454069517373)
+
+GAMMA Distribution:
+  Parameters: alpha=1.6468, beta=16.1091
+  AIC: 35701.6930
+  BIC: 35720.7921
+  Log-Likelihood: -17847.8465
+  Raw Parameters: (1.6467574556980358, 4.136914063276759, 16.10909900473471)
+
+FSNEDECOR Distribution:
+  Parameters: dfn=3.4298, dfd=72.3841
+  AIC: 35718.0202
+  BIC: 35743.4857
+  Log-Likelihood: -17855.0101
+  Raw Parameters: (3.429764866749485, 72.38413956666966, 4.0893652231972055, 25.932268154620182)
+
+GOMPERTZ Distribution:
+  Parameters: c=1.6151, scale=61.5713
+  AIC: 35728.6666
+  BIC: 35747.7657
+  Log-Likelihood: -17861.3333
+  Raw Parameters: (1.6151497502048144, 4.545454545445532, 61.57129112094762)
+
+BETAPRIME Distribution:
+  Parameters: alpha=1.8950, beta=15.2701, scale=3.8288
+  AIC: 35742.0796
+  BIC: 35767.5451
+  Log-Likelihood: -17867.0398
+  Raw Parameters: (1.8950236243545842, 15.270088051698337, 3.8287684670491196, 203.09487539996275)
+
+LOGNORMAL Distribution:
+  Parameters: s=0.7144, scale=23.2641
+  AIC: 35838.0860
+  BIC: 35857.1851
+  Log-Likelihood: -17916.0430
+  Raw Parameters: (0.7143539238158496, 1.151002198492138, 23.264070152144832)
+
+EXPONENTIAL Distribution:
+  Parameters: lambda=0.0383
+  AIC: 36117.3443
+  BIC: 36130.0770
+  Log-Likelihood: -18056.6721
+  Raw Parameters: (4.545454545454546, 26.119194780667865)
+
+LOMAX Distribution:
+  Parameters: c=17810554.6585, scale=4.5455
+  AIC: 36119.3839
+  BIC: 36138.4830
+  Log-Likelihood: -18056.6920
+  Raw Parameters: (17810554.65849811, 4.545454538813647, 463778917.907714)
+
+WEIBULL Distribution:
+  Parameters: c=1.5933, scale=34.5204
+  AIC: 36861.9383
+  BIC: 36881.0374
+  Log-Likelihood: -18427.9691
+  Raw Parameters: (1.5933394846972113, -0.6855500153083001, 34.52038330996787)
+
+NORMAL Distribution:
+  Parameters: mu=30.2082, sigma=20.1331
+  AIC: 38027.2050
+  BIC: 38039.9378
+  Log-Likelihood: -19011.6025
+  Raw Parameters: (30.20824524312896, 20.133082911908453)
+
+GMOL Distribution:
+  Parameters: alpha=0.5000, lambda=0.5000, tau=39075322413919.4766, beta=1198231039483867.5000
+  AIC: 38474.1575
+  BIC: 38499.6230
+  Log-Likelihood: -19233.0787
+  Raw Parameters: (0.5, 0.5, 39075322413919.48, 1198231039483867.5)
+
+======================================================================
+BEST FITTING DISTRIBUTION: BETA
+======================================================================
+Parameters: alpha=0.9476, beta=1.8081
+AIC: -1414.3366
+BIC: -1388.8711
+Log-Likelihood: 711.1683

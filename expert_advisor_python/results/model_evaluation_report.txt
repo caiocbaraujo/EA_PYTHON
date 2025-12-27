@@ -1,0 +1,51 @@
+======================================================================
+XGBOOST PRICE PREDICTION MODEL - EVALUATION REPORT
+======================================================================
+
+Generated: 2025-12-02 07:17:30
+Prediction Horizon: 5 candles
+
+REGRESSION MODEL METRICS (Predicting Return %)
+----------------------------------------------------------------------
+
+TRAIN Set:
+  MAE:  0.0453% (return prediction error)
+  RMSE: 0.0659% (return prediction error)
+  MAPE: 0.0453% (mean absolute return error)
+  R²:   0.0056
+
+VAL Set:
+  MAE:  0.0376% (return prediction error)
+  RMSE: 0.0547% (return prediction error)
+  MAPE: 0.0376% (mean absolute return error)
+  R²:   -0.0006
+
+TEST Set:
+  MAE:  0.0401% (return prediction error)
+  RMSE: 0.0567% (return prediction error)
+  MAPE: 0.0401% (mean absolute return error)
+  R²:   -0.0074
+
+
+CLASSIFICATION MODEL METRICS
+----------------------------------------------------------------------
+
+TRAIN Set:
+  Accuracy:  0.5784
+  Precision: 0.7660
+  Recall:    0.2979
+  F1-Score:  0.4290
+
+VAL Set:
+  Accuracy:  0.4976
+  Precision: 0.6000
+  Recall:    0.1607
+  F1-Score:  0.2535
+
+TEST Set:
+  Accuracy:  0.5355
+  Precision: 0.4935
+  Recall:    0.1949
+  F1-Score:  0.2794
+
+  Test Set ROC-AUC: 0.5686

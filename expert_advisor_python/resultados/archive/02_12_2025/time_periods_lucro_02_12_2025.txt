@@ -1,0 +1,25 @@
+================================================================================
+DESCRIÇÃO DA OTIMIZAÇÃO - TIME PERIODS LUCRO
+================================================================================
+Data/Hora de Execução: 2025-12-09 09:44:37
+Última Data no Dataset: 02/12/2025
+
+Estratégia: Maximizar Lucro Líquido (volume + frequência)
+
+Períodos Testados:
+  • Opening: 10:00 - 11:55
+  • Closing: 15:00 - 17:55
+  • Custom Short Period: 10:10 - 14:55
+  • Custom Long Period: 10:10 - 17:55
+
+Parâmetros Testados:
+  • Mult_TP: 0.6, 0.8, 1.0
+  • Lucro_Min: 5.0, 10.0, 15.0, 20.0 R$
+  • Score_In: 10.0, 15.0, 20.0, 25.0
+  • Score_Out: 10.0, 15.0, 20.0, 25.0
+  • Grid_Mult: X10_GRID, X12_GRID
+
+Combinações por período: 384
+Total de execuções (4 períodos): 1536
+
+================================================================================

@@ -1,0 +1,67 @@
+======================================================================
+RELATÓRIO DE COMPARAÇÃO: BACKTEST ENGINE vs METATRADER 5
+======================================================================
+
+Generated: 2025-12-26 21:04:10
+
+
+======================================================================
+MÉTRICAS AGREGADAS
+======================================================================
+
+Total de Trades:
+  MT5:       54
+  Backtest:  21
+  Diferença: -33
+
+Lucro Total:
+  MT5:       R$ -136.00
+  Backtest:  R$ -27.00
+  Diferença: R$ 109.00 (80.15%)
+
+Win Rate:
+  MT5:       94.44%
+  Backtest:  71.43%
+  Diferença: -23.02%
+
+
+======================================================================
+MATCHING TRADE-A-TRADE
+======================================================================
+
+Matches encontrados: 1
+Trades do backtest sem match: 20
+Posições do MT5 sem match: 53
+
+
+======================================================================
+DISCREPÂNCIAS IDENTIFICADAS
+======================================================================
+
+Total de discrepâncias: 77
+
+Discrepâncias por tipo:
+  TRADE_FALTANTE: 53
+  TRADE_EXTRA: 20
+  TIMING_DIFF: 1
+  PRICE_DIFF: 2
+  PROFIT_DIFF: 1
+
+======================================================================
+ANÁLISE DE CASOS ESPECÍFICOS
+======================================================================
+
+Análise de Agrupamento:
+  Trades do backtest: 21
+  Posições do MT5: 54
+  Razão de agrupamento: 2.57x
+  Posições clusterizadas (< 5min): 34
+
+Análise de Grid Orders:
+  Posições MT5 com volume > 1: 22
+  Volumes únicos: [2, 3, 4, 5]
+
+Análise de Stop Loss / Take Profit:
+  Execuções de TP no MT5: 45
+  Execuções de SL no MT5: 0
+

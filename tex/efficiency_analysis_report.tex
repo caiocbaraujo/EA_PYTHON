@@ -1,0 +1,768 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{enumitem}
+
+\geometry{margin=2.5cm}
+
+\title{Relatório de Análise de Configuração de Eficiência}
+\author{Gerado em: 2025-12-20 11:46:35}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Resumo Executivo}
+
+\subsection{Melhores Configurações Encontradas}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Métrica} & \textbf{Melhor Geral} & \textbf{Principal} & \textbf{Fullsweep1} & \textbf{ScoreOutBigger} & \textbf{Fullsweep2} \\
+\midrule
+\textbf{Profit Factor} & 2.350 & 2.113 & 2.350 & 2.350 & 2.350 \\
+\textbf{Lucro Líquido (R\$)} & 2237 & 1836 & 2237 & 2237 & 2237 \\
+\textbf{Trades} & 97 & 88 & 97 & 97 & 97 \\
+\textbf{Taxa de Acerto (\%)} & 89.69 & 88.64 & 89.69 & 89.69 & 89.69 \\
+\textbf{Lucro Médio/Trade} & 23.06 & 20.86 & 23.06 & 23.06 & 23.06 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Total de Combinações Analisadas:} 556 (Principal: 48, Fullsweep1: 120, ScoreOutBigger: 64, Fullsweep2: 324)
+
+\subsection{Faixas de Parâmetros Ótimas}
+
+Baseado na análise consolidada de 556 combinações:
+
+\begin{itemize}
+\item \textbf{Mult\_TP}: \textbf{Qualquer valor 0.4-0.8} (confirmado: impacto zero)
+\item \textbf{Lucro\_Min}: 5 - 10 R\$ (ótimo: 10.0)
+\item \textbf{Score\_In}: 40 - 45 (ótimo: 45.0)
+\item \textbf{Score\_Out}: 35 - 50 (ótimo: 40.0)
+\item \textbf{Grid\_Mult}: \textbf{X12\_GRID exclusivamente} (X10 e X15 devem ser evitados)
+\end{itemize}
+
+\textbf{Descoberta Crítica:} Mult\_TP não possui impacto nos resultados - valores 0.4, 0.7 e 0.8 produzem resultados idênticos.
+
+\newpage
+
+\section{Análise Principal de Eficiência}
+
+\textbf{Total de Combinações Testadas:} 48
+
+\subsection{Top 10 Configurações por Profit Factor}
+
+\begin{longtable}{ccccccccc}
+\toprule
+\textbf{Rank} & \textbf{Mult\_TP} & \textbf{Lucro\_Min} & \textbf{Score\_In} & \textbf{Score\_Out} & \textbf{Grid\_Mult} & \textbf{Profit\_Factor} & \textbf{Lucro Líquido} & \textbf{Trades} & \textbf{Taxa de Acerto} & \textbf{Lucro Médio} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Rank} & \textbf{Mult\_TP} & \textbf{Lucro\_Min} & \textbf{Score\_In} & \textbf{Score\_Out} & \textbf{Grid\_Mult} & \textbf{Profit\_Factor} & \textbf{Lucro Líquido} & \textbf{Trades} & \textbf{Taxa de Acerto} & \textbf{Lucro Médio} \\
+\midrule
+\endhead
+1 & 0.4 & 5 & 40 & 25 & X12\_GRID & 2.113 & R\$ 1836 & 88 & 88.64\% & R\$ 20.86 \\
+2 & 0.4 & 5 & 40 & 20 & X12\_GRID & 2.095 & R\$ 1838 & 86 & 86.05\% & R\$ 21.37 \\
+3 & 0.4 & 5 & 35 & 20 & X12\_GRID & 2.022 & R\$ 1784 & 92 & 83.70\% & R\$ 19.39 \\
+4 & 0.4 & 5 & 35 & 25 & X12\_GRID & 1.989 & R\$ 1716 & 94 & 86.17\% & R\$ 18.26 \\
+5 & 0.4 & 5 & 45 & 20 & X12\_GRID & 1.927 & R\$ 1613 & 80 & 86.25\% & R\$ 20.16 \\
+6 & 0.4 & 5 & 45 & 25 & X12\_GRID & 1.922 & R\$ 1585 & 82 & 89.02\% & R\$ 19.33 \\
+7 & 0.4 & 5 & 45 & 15 & X12\_GRID & 1.859 & R\$ 1645 & 79 & 87.34\% & R\$ 20.82 \\
+8 & 0.4 & 10 & 35 & 20 & X12\_GRID & 1.850 & R\$ 1810 & 93 & 82.80\% & R\$ 19.46 \\
+9 & 0.4 & 10 & 40 & 20 & X12\_GRID & 1.827 & R\$ 1747 & 87 & 85.06\% & R\$ 20.08 \\
+10 & 0.4 & 5 & 40 & 15 & X12\_GRID & 1.787 & R\$ 1693 & 85 & 84.71\% & R\$ 19.92 \\
+\bottomrule
+\end{longtable}
+
+\subsection{Análise de Sensibilidade dos Parâmetros}
+
+\subsubsection{Impacto do Score\_In}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{cccccc}
+\toprule
+\textbf{Score\_In} & \textbf{PF Médio} & \textbf{PF Máximo} & \textbf{Lucro Médio} & \textbf{Lucro Máximo} & \textbf{Trades Médio} \\
+\midrule
+35 & 1.619 & 2.022 & R\$ 1466 & R\$ 1854 & 99 \\
+40 & 1.659 & 2.113 & R\$ 1520 & R\$ 1866 & 95 \\
+45 & 1.614 & 1.927 & R\$ 1387 & R\$ 1787 & 88 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Impacto do Score\_Out}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{cccccc}
+\toprule
+\textbf{Score\_Out} & \textbf{PF Médio} & \textbf{PF Máximo} & \textbf{Lucro Médio} & \textbf{Lucro Máximo} & \textbf{Trades Médio} \\
+\midrule
+10 & 1.462 & 1.778 & R\$ 1128 & R\$ 1589 & 88 \\
+15 & 1.589 & 1.859 & R\$ 1454 & R\$ 1693 & 94 \\
+20 & 1.810 & 2.095 & R\$ 1768 & R\$ 1866 & 98 \\
+25 & 1.662 & 2.113 & R\$ 1481 & R\$ 1836 & 96 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Impacto do Grid\_Mult}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{cccccc}
+\toprule
+\textbf{Grid\_Mult} & \textbf{PF Médio} & \textbf{PF Máximo} & \textbf{Lucro Médio} & \textbf{Lucro Máximo} & \textbf{Trades Médio} \\
+\midrule
+X10\_GRID & 1.517 & 1.763 & R\$ 1380 & R\$ 1866 & 103 \\
+X12\_GRID & 1.745 & 2.113 & R\$ 1535 & R\$ 1838 & 84 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Compensação entre Profit Factor e Lucro Líquido}
+
+Top 5 por Profit Factor vs Top 5 por Lucro Líquido:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+\textbf{Métrica} & \textbf{Top 5 por PF (Média)} & \textbf{Top 5 por Lucro (Média)} \\
+\midrule
+Profit Factor & 2.029 & 1.881 \\
+Lucro Líquido & R\$ 1757 & R\$ 1843 \\
+Trades & 88 & 104 \\
+Taxa de Acerto & 86.16\% & 86.75\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+
+\section{Análise Expandida Fullsweep1}
+
+\textbf{Total de Combinações Testadas:} 120 \\
+\textbf{Parâmetros Expandidos:} Score\_In até 50, Grid\_Mult inclui X15\_GRID
+
+\subsection{Melhores Configurações com Parâmetros Expandidos}
+
+\textbf{Melhor com Score\_In = 50:}
+\begin{itemize}
+\item Profit Factor: 1.939
+\item Lucro Líquido: R\$ 1445
+\item Parâmetros: Lucro\_Min=5.0, Score\_Out=40.0, Grid\_Mult=X12\_GRID
+\end{itemize}
+
+\textbf{Melhor com X15\_GRID:}
+\begin{itemize}
+\item Profit Factor: 1.877
+\item Lucro Líquido: R\$ 1297
+\item Parâmetros: Lucro\_Min=10.0, Score\_In=50.0, Score\_Out=40.0
+\end{itemize}
+
+\subsection{Comparação com Execução Principal}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+\textbf{Métrica} & \textbf{Execução Principal} & \textbf{Fullsweep1} & \textbf{Melhoria} \\
+\midrule
+Melhor Profit Factor & 2.113 & 2.350 & 11.2\% \\
+Melhor Lucro Líquido & R\$ 1866 & R\$ 2237 & 19.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+
+\section{Análise ScoreOutBigger}
+
+\textbf{Total de Combinações Testadas:} 64 \\
+\textbf{Foco:} Testando valores mais altos de Score\_Out (40-50)
+
+\subsection{Top 10 Configurações com Score\_Out Mais Alto}
+
+\begin{longtable}{ccccccccc}
+\toprule
+\textbf{Rank} & \textbf{Lucro\_Min} & \textbf{Score\_In} & \textbf{Score\_Out} & \textbf{Grid\_Mult} & \textbf{Profit\_Factor} & \textbf{Lucro Líquido} & \textbf{Trades} & \textbf{Taxa de Acerto} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Rank} & \textbf{Lucro\_Min} & \textbf{Score\_In} & \textbf{Score\_Out} & \textbf{Grid\_Mult} & \textbf{Profit\_Factor} & \textbf{Lucro Líquido} & \textbf{Trades} & \textbf{Taxa de Acerto} \\
+\midrule
+\endhead
+1 & 10 & 45 & 40 & X12\_GRID & 2.350 & R\$ 2237 & 97 & 89.69\% \\
+2 & 5 & 40 & 40 & X12\_GRID & 2.247 & R\$ 1972 & 109 & 88.07\% \\
+3 & 5 & 40 & 45 & X12\_GRID & 2.247 & R\$ 1972 & 109 & 88.07\% \\
+4 & 5 & 40 & 50 & X12\_GRID & 2.247 & R\$ 1972 & 109 & 88.07\% \\
+5 & 10 & 45 & 35 & X12\_GRID & 2.244 & R\$ 2138 & 95 & 89.47\% \\
+6 & 10 & 45 & 45 & X12\_GRID & 2.177 & R\$ 2026 & 97 & 89.69\% \\
+7 & 10 & 45 & 50 & X12\_GRID & 2.177 & R\$ 2026 & 97 & 89.69\% \\
+8 & 5 & 40 & 35 & X12\_GRID & 2.128 & R\$ 1868 & 103 & 87.38\% \\
+9 & 10 & 40 & 35 & X12\_GRID & 2.110 & R\$ 2105 & 104 & 86.54\% \\
+10 & 5 & 45 & 40 & X12\_GRID & 2.107 & R\$ 1807 & 97 & 90.72\% \\
+\bottomrule
+\end{longtable}
+
+\subsection{Impacto de Valores Mais Altos de Score\_Out}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+\textbf{Métrica} & \textbf{Score\_Out < 40 (Principal)} & \textbf{Score\_Out >= 40 (ScoreOutBigger)} \\
+\midrule
+Profit Factor Médio & 1.631 & 1.752 \\
+Profit Factor Máximo & 2.113 & 2.350 \\
+Lucro Líquido Médio & R\$ 1458 & R\$ 1488 \\
+Trades Médio & 94 & 86 \\
+Taxa de Acerto Média & 86.12\% & 84.70\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+
+\section{Análise Fullsweep2: Impacto do Mult\_TP}
+
+\textbf{Total de Combinações Testadas:} 324 \\
+\textbf{Parâmetros Testados:} Mult\_TP (0.4, 0.7, 0.8), Lucro\_Min (5, 10, 15), Score\_In (35, 40, 45), Score\_Out (35, 40, 45, 50), Grid\_Mult (X10, X12, X15) \\
+\textbf{Horário de Operação:} 10:30 - 14:55
+
+\subsection{Descoberta Crítica: Mult\_TP Não Tem Impacto}
+
+A análise do fullsweep2 revelou uma descoberta fundamental: \textbf{o parâmetro Mult\_TP não possui impacto significativo nos resultados}.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Mult\_TP} & \textbf{PF Médio} & \textbf{PF Máximo} & \textbf{Lucro Médio} & \textbf{Lucro Máximo} \\
+\midrule
+0.4 & 1.685 & 2.350 & R\$ 1441 & R\$ 2237 \\
+0.7 & 1.685 & 2.350 & R\$ 1441 & R\$ 2237 \\
+0.8 & 1.685 & 2.350 & R\$ 1441 & R\$ 2237 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Conclusão:} Todos os valores de Mult\_TP (0.4, 0.7, 0.8) produzem resultados \textbf{idênticos} em todas as combinações testadas. Isso confirma que Mult\_TP é um parâmetro não crítico para otimização de eficiência e pode ser fixado em qualquer valor dentro desta faixa sem impacto na performance.
+
+\subsection{Top 10 Configurações do Fullsweep2}
+
+\begin{longtable}{ccccccccc}
+\toprule
+\textbf{Rank} & \textbf{Mult\_TP} & \textbf{Lucro\_Min} & \textbf{Score\_In} & \textbf{Score\_Out} & \textbf{Grid\_Mult} & \textbf{Profit\_Factor} & \textbf{Lucro Líquido} & \textbf{Trades} & \textbf{Taxa de Acerto} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Rank} & \textbf{Mult\_TP} & \textbf{Lucro\_Min} & \textbf{Score\_In} & \textbf{Score\_Out} & \textbf{Grid\_Mult} & \textbf{Profit\_Factor} & \textbf{Lucro Líquido} & \textbf{Trades} & \textbf{Taxa de Acerto} \\
+\midrule
+\endhead
+1 & 0.4/0.7/0.8 & 10.0 & 45.0 & 40.0 & X12\_GRID & 2.350 & R\$ 2237 & 97 & 89.69\% \\
+2 & 0.4/0.7/0.8 & 5.0 & 40.0 & 40.0 & X12\_GRID & 2.247 & R\$ 1972 & 109 & 88.07\% \\
+3 & 0.4/0.7/0.8 & 5.0 & 40.0 & 45.0 & X12\_GRID & 2.247 & R\$ 1972 & 109 & 88.07\% \\
+4 & 0.4/0.7/0.8 & 5.0 & 40.0 & 50.0 & X12\_GRID & 2.247 & R\$ 1972 & 109 & 88.07\% \\
+5 & 0.4/0.7/0.8 & 10.0 & 45.0 & 35.0 & X12\_GRID & 2.244 & R\$ 2138 & 95 & 89.47\% \\
+6 & 0.4/0.7/0.8 & 10.0 & 45.0 & 45.0 & X12\_GRID & 2.177 & R\$ 2026 & 97 & 89.69\% \\
+7 & 0.4/0.7/0.8 & 10.0 & 45.0 & 50.0 & X12\_GRID & 2.177 & R\$ 2026 & 97 & 89.69\% \\
+8 & 0.4/0.7/0.8 & 5.0 & 40.0 & 35.0 & X12\_GRID & 2.128 & R\$ 1868 & 103 & 87.38\% \\
+9 & 0.4/0.7/0.8 & 10.0 & 40.0 & 35.0 & X12\_GRID & 2.110 & R\$ 2105 & 104 & 86.54\% \\
+10 & 0.4/0.7/0.8 & 5.0 & 45.0 & 40.0 & X12\_GRID & 2.107 & R\$ 1807 & 97 & 90.72\% \\
+\bottomrule
+\end{longtable}
+
+\subsection{Impacto do Grid\_Mult no Fullsweep2}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Grid\_Mult} & \textbf{PF Médio} & \textbf{PF Máximo} & \textbf{Lucro Médio} & \textbf{Combinações} \\
+\midrule
+X10\_GRID & 1.479 & 2.029 & R\$ 1245 & 108 \\
+X12\_GRID & 2.027 & 2.350 & R\$ 1962 & 108 \\
+X15\_GRID & 1.550 & 1.677 & R\$ 1115 & 108 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Observações:}
+\begin{itemize}
+\item \textbf{X12\_GRID} mantém-se como a melhor opção, com PF médio de 2.027 e máximo de 2.350
+\item \textbf{X15\_GRID} apresenta performance consistentemente inferior, com PF máximo de apenas 1.677
+\item \textbf{X10\_GRID} mostra resultados intermediários, mas significativamente inferiores ao X12\_GRID
+\end{itemize}
+
+\newpage
+
+\section{Configurações a Evitar}
+
+Com base na análise de todos os runs (Principal, Fullsweep1, ScoreOutBigger e Fullsweep2), identificamos padrões claros de configurações que devem ser \textbf{evitadas} devido ao baixo Profit Factor e performance subótima.
+
+\subsection{Padrões Problemáticos Identificados}
+
+\subsubsection{1. X10\_GRID com Lucro\_Min Alto}
+
+\textbf{Configuração Problemática:} X10\_GRID + Lucro\_Min = 10.0 ou 15.0
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+\textbf{Configuração} & \textbf{PF Médio} & \textbf{PF Máximo} \\
+\midrule
+X10\_GRID + Lucro\_Min=10.0 & 1.292 & 1.326 \\
+X10\_GRID + Lucro\_Min=15.0 & 1.312 & 1.340 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Por que evitar:}
+\begin{itemize}
+\item Profit Factor extremamente baixo (1.29-1.34), indicando risco desproporcional ao retorno
+\item Lucro médio por trade muito baixo quando combinado com Lucro\_Min alto
+\item Taxa de acerto não compensa o lucro reduzido por trade
+\end{itemize}
+
+\textbf{Exemplo de Configuração a Evitar:}
+\begin{itemize}
+\item Mult\_TP: Qualquer valor
+\item Lucro\_Min: 10.0 ou 15.0
+\item Score\_In: 45.0
+\item Score\_Out: 35.0, 40.0, 45.0 ou 50.0
+\item Grid\_Mult: \textbf{X10\_GRID} (evitar!)
+\item Resultado: PF entre 1.245 e 1.340
+\end{itemize}
+
+\subsubsection{2. X15\_GRID em Geral}
+
+\textbf{Configuração Problemática:} Qualquer combinação com X15\_GRID
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+\textbf{Métrica} & \textbf{X15\_GRID} & \textbf{X12\_GRID (Comparação)} \\
+\midrule
+PF Médio & 1.550 & 2.027 \\
+PF Máximo & 1.677 & 2.350 \\
+Lucro Médio & R\$ 1115 & R\$ 1962 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Por que evitar:}
+\begin{itemize}
+\item PF máximo de apenas 1.677, muito abaixo do ótimo (2.350)
+\item Performance consistentemente inferior em todas as combinações testadas
+\item Não oferece vantagens sobre X12\_GRID em nenhum cenário
+\end{itemize}
+
+\subsubsection{3. Score\_Out Muito Baixo (< 20)}
+
+\textbf{Configuração Problemática:} Score\_Out = 10 ou 15
+
+\begin{itemize}
+\item PF médio: 1.462-1.589 (muito abaixo do ótimo)
+\item Saídas prematuras reduzem o lucro potencial por trade
+\item Aumenta a quantidade de trades mas reduz a qualidade
+\end{itemize}
+
+\subsection{Resumo de Configurações a Evitar}
+
+\begin{enumerate}
+\item \textbf{EVITAR:} X10\_GRID + Lucro\_Min $\geq$ 10.0
+   \begin{itemize}
+   \item PF típico: 1.25-1.34
+   \item Performance extremamente subótima
+   \end{itemize}
+
+\item \textbf{EVITAR:} X15\_GRID em qualquer combinação
+   \begin{itemize}
+   \item PF máximo: 1.677 (30\% inferior ao ótimo)
+   \item Nunca supera X12\_GRID
+   \end{itemize}
+
+\item \textbf{EVITAR:} Score\_Out < 20
+   \begin{itemize}
+   \item PF médio: < 1.6
+   \item Saídas prematuras prejudicam performance
+   \end{itemize}
+
+\item \textbf{EVITAR:} Combinações com Score\_In muito baixo (35) + Grid\_Mult inadequado
+   \begin{itemize}
+   \item Aumenta trades mas reduz PF significativamente
+   \end{itemize}
+\end{enumerate}
+
+\newpage
+
+\section{Análise Comparativa: Eficiência vs Foco em Lucro}
+
+\subsection{Comparação de Estratégias}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+\textbf{Métrica} & \textbf{Estratégia de Eficiência (Melhor PF)} & \textbf{Estratégia de Lucro (Melhor Lucro)} \\
+\midrule
+\textbf{Profit Factor} & 2.350 & 2.037 \\
+\textbf{Lucro Líquido} & R\$ 2237 & R\$ 2612 \\
+\textbf{Trades} & 97 & 143 \\
+\textbf{Taxa de Acerto} & 89.69\% & 84.62\% \\
+\textbf{Lucro Médio/Trade} & R\$ 23.06 & R\$ 18.27 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Diferenças de Parâmetros}
+
+\textbf{Estratégia de Eficiência (Melhor):}
+\begin{itemize}
+\item Mult\_TP: 0.4
+\item Lucro\_Min: 10.0
+\item Score\_In: 45.0
+\item Score\_Out: 40.0
+\item Grid\_Mult: X12\_GRID
+\end{itemize}
+
+\textbf{Estratégia de Lucro (Melhor):}
+\begin{itemize}
+\item Mult\_TP: 0.4
+\item Lucro\_Min: 5
+\item Score\_In: 20
+\item Score\_Out: 20
+\item Grid\_Mult: X10\_GRID
+\end{itemize}
+
+\subsection{Compensações de Performance}
+
+\begin{itemize}
+\item \textbf{Estratégia de Eficiência} prioriza Profit Factor (qualidade sobre quantidade)
+  \begin{itemize}
+  \item Profit Factor mais alto indica retornos ajustados ao risco melhores
+  \item Tipicamente menos trades mas maior taxa de acerto
+  \item Melhor para preservação de capital e performance consistente
+  \end{itemize}
+
+\item \textbf{Estratégia de Lucro} prioriza Lucro Líquido absoluto (volume sobre qualidade)
+  \begin{itemize}
+  \item Lucro total mais alto mas potencialmente menor Profit Factor
+  \item Mais trades executados
+  \item Melhor para maximizar retornos quando capital não é uma restrição
+  \end{itemize}
+\end{itemize}
+
+\newpage
+
+\section{Achados Principais \& Recomendações}
+
+\subsection{Combinações de Parâmetros Ótimas}
+
+\textbf{Top 5 Configurações para Uso em Produção:}
+
+\begin{enumerate}
+\item \textbf{Configuração 1} (PF: 2.350)
+  \begin{itemize}
+  \item Mult\_TP: 0.4
+  \item Lucro\_Min: 10.0
+  \item Score\_In: 45.0
+  \item Score\_Out: 40.0
+  \item Grid\_Mult: X12\_GRID
+  \item Resultados: R\$ 2237 lucro, 97 trades, 89.69\% taxa de acerto
+  \end{itemize}
+
+\item \textbf{Configuração 2} (PF: 2.350)
+  \begin{itemize}
+  \item Mult\_TP: 0.4
+  \item Lucro\_Min: 10.0
+  \item Score\_In: 45.0
+  \item Score\_Out: 40.0
+  \item Grid\_Mult: X12\_GRID
+  \item Resultados: R\$ 2237 lucro, 97 trades, 89.69\% taxa de acerto
+  \end{itemize}
+
+\item \textbf{Configuração 3} (PF: 2.247)
+  \begin{itemize}
+  \item Mult\_TP: 0.4
+  \item Lucro\_Min: 5.0
+  \item Score\_In: 40.0
+  \item Score\_Out: 45.0
+  \item Grid\_Mult: X12\_GRID
+  \item Resultados: R\$ 1972 lucro, 109 trades, 88.07\% taxa de acerto
+  \end{itemize}
+
+\item \textbf{Configuração 4} (PF: 2.247)
+  \begin{itemize}
+  \item Mult\_TP: 0.4
+  \item Lucro\_Min: 5.0
+  \item Score\_In: 40.0
+  \item Score\_Out: 40.0
+  \item Grid\_Mult: X12\_GRID
+  \item Resultados: R\$ 1972 lucro, 109 trades, 88.07\% taxa de acerto
+  \end{itemize}
+
+\item \textbf{Configuração 5} (PF: 2.247)
+  \begin{itemize}
+  \item Mult\_TP: 0.4
+  \item Lucro\_Min: 5.0
+  \item Score\_In: 40.0
+  \item Score\_Out: 50.0
+  \item Grid\_Mult: X12\_GRID
+  \item Resultados: R\$ 1972 lucro, 109 trades, 88.07\% taxa de acerto
+  \end{itemize}
+\end{enumerate}
+
+\subsection{Faixas de Parâmetros para Máximo Profit Factor}
+
+Baseado na análise de todos os runs (Principal, Fullsweep1, ScoreOutBigger e Fullsweep2):
+
+\begin{itemize}
+\item \textbf{Mult\_TP}: \textbf{Qualquer valor entre 0.4-0.8} (confirmado: impacto zero nos resultados)
+\item \textbf{Lucro\_Min}: 5 - 10 R\$ (ótimo: 10.0 para melhor PF, 5.0 para mais trades)
+\item \textbf{Score\_In}: 40 - 45 (ótimo: 45.0 para melhor PF, 40.0 para mais trades)
+\item \textbf{Score\_Out}: 35 - 50 (ótimo: 40.0 para melhor equilíbrio)
+\item \textbf{Grid\_Mult}: \textbf{X12\_GRID exclusivamente} (X10\_GRID e X15\_GRID devem ser evitados)
+\end{itemize}
+
+\subsection{Insights Principais}
+
+\begin{enumerate}
+\item \textbf{X12\_GRID é Ótimo}: X12\_GRID consistentemente supera X10\_GRID e X15\_GRID em Profit Factor
+  \begin{itemize}
+  \item Melhor equilíbrio entre frequência e qualidade de trades
+  \item Lucro médio por trade mais alto
+  \end{itemize}
+
+\item \textbf{Ponto Ideal do Score\_Out}: Valores de Score\_Out entre 35-40 mostram melhores resultados
+  \begin{itemize}
+  \item Muito baixo (< 25): Saídas prematuras, Profit Factor menor
+  \item Muito alto (> 45): Menos trades, mas não necessariamente melhor PF
+  \item Faixa ótima: 35-40 para melhor equilíbrio
+  \end{itemize}
+
+\item \textbf{Impacto do Score\_In}: Score\_In de 40-45 fornece qualidade de entrada ótima
+  \begin{itemize}
+  \item Valores mais altos (45-50) reduzem significativamente a quantidade de trades
+  \item Valores mais baixos (35) aumentam trades mas reduzem Profit Factor
+  \end{itemize}
+
+\item \textbf{Mult\_TP Não Tem Impacto}: Confirmado no Fullsweep2 - valores 0.4, 0.7 e 0.8 produzem resultados \textbf{idênticos}
+  \begin{itemize}
+  \item Pode ser fixado em qualquer valor entre 0.4-0.8 sem impacto na performance
+  \item Parâmetro não crítico para otimização de eficiência
+  \end{itemize}
+
+\item \textbf{Valores Mais Altos de Score\_Out (40-50) Mostram Promessa}:
+  \begin{itemize}
+  \item Melhor Profit Factor geral encontrado: 2.350 (Score\_Out=40)
+  \item Taxas de acerto mais altas (89-91\%)
+  \item Menos trades mas de maior qualidade
+  \end{itemize}
+\end{enumerate}
+
+\subsection{Recomendações para Uso em Produção}
+
+\textbf{Configuração Recomendada (Melhor Geral):}
+\begin{itemize}
+\item Mult\_TP: \textbf{Qualquer valor 0.4-0.8} (sem impacto)
+\item Lucro\_Min: 10.0
+\item Score\_In: 45.0
+\item Score\_Out: 40.0
+\item Grid\_Mult: \textbf{X12\_GRID} (obrigatório)
+\item Esperado: PF 2.350, R\$ 2237 lucro, 97 trades, 89.69\% taxa de acerto
+\end{itemize}
+
+\textbf{Configurações Alternativas:}
+
+\begin{enumerate}
+\item \textbf{Conservadora (Maior Taxa de Acerto)}: Score\_Out = 40-45, Score\_In = 45
+  \begin{itemize}
+  \item Menos trades mas maior qualidade
+  \item Taxa de acerto tipicamente > 90\%
+  \end{itemize}
+
+\item \textbf{Equilibrada (Melhor PF)}: Score\_Out = 35-40, Score\_In = 40
+  \begin{itemize}
+  \item Bom equilíbrio entre frequência e qualidade de trades
+  \item Profit Factor tipicamente > 2.1
+  \end{itemize}
+
+\item \textbf{Agressiva (Mais Trades)}: Score\_Out = 25-30, Score\_In = 35-40
+  \begin{itemize}
+  \item Mais oportunidades de trading
+  \item PF ligeiramente menor mas maior potencial de lucro absoluto
+  \end{itemize}
+\end{enumerate}
+
+\newpage
+
+\section{Conclusão Geral}
+
+Esta seção apresenta uma síntese abrangente de todos os achados baseados na análise de quatro runs de otimização: Execução Principal (48 combinações), Fullsweep1 (120 combinações), ScoreOutBigger (64 combinações) e Fullsweep2 (324 combinações), totalizando \textbf{556 combinações testadas}.
+
+\subsection{Síntese dos Principais Achados}
+
+\subsubsection{1. Descoberta Crítica: Mult\_TP é Irrelevante}
+
+A análise do Fullsweep2 revelou que o parâmetro \textbf{Mult\_TP não possui impacto algum} nos resultados. Valores de 0.4, 0.7 e 0.8 produzem resultados \textbf{idênticos} em todas as combinações testadas. Esta é uma descoberta fundamental que simplifica significativamente o processo de otimização, permitindo fixar este parâmetro em qualquer valor dentro desta faixa sem preocupação.
+
+\subsubsection{2. X12\_GRID é a Única Opção Válida}
+
+A análise consolidada de todos os runs confirma que \textbf{X12\_GRID é a única opção viável} para Grid\_Mult:
+\begin{itemize}
+\item \textbf{X12\_GRID}: PF médio 2.027, PF máximo 2.350, lucro médio R\$ 1962
+\item \textbf{X10\_GRID}: PF médio 1.479, PF máximo 2.029, lucro médio R\$ 1245 (37\% inferior)
+\item \textbf{X15\_GRID}: PF médio 1.550, PF máximo 1.677, lucro médio R\$ 1115 (43\% inferior)
+\end{itemize}
+
+\textbf{Conclusão:} X10\_GRID e X15\_GRID devem ser completamente evitados em produção.
+
+\subsubsection{3. Configuração Ótima Confirmada}
+
+A melhor configuração encontrada em todos os runs é:
+\begin{itemize}
+\item Mult\_TP: Qualquer valor (0.4-0.8)
+\item Lucro\_Min: 10.0
+\item Score\_In: 45.0
+\item Score\_Out: 40.0
+\item Grid\_Mult: X12\_GRID
+\item \textbf{Resultado:} PF 2.350, R\$ 2237 lucro, 97 trades, 89.69\% taxa de acerto
+\end{itemize}
+
+Esta configuração foi consistentemente a melhor em múltiplos runs, demonstrando robustez e confiabilidade.
+
+\subsubsection{4. Padrões de Configurações Problemáticas}
+
+Identificamos três padrões claros de configurações que devem ser evitadas:
+
+\begin{enumerate}
+\item \textbf{X10\_GRID + Lucro\_Min $\geq$ 10.0}: PF entre 1.25-1.34 (extremamente baixo)
+\item \textbf{X15\_GRID em qualquer combinação}: PF máximo 1.677 (30\% inferior ao ótimo)
+\item \textbf{Score\_Out < 20}: PF médio < 1.6 (saídas prematuras prejudicam performance)
+\end{enumerate}
+
+\subsection{Insights Consolidados}
+
+\subsubsection{Parâmetros Críticos vs Não-Críticos}
+
+\textbf{Parâmetros Críticos (alto impacto):}
+\begin{itemize}
+\item \textbf{Grid\_Mult}: Impacto extremo - X12\_GRID é obrigatório
+\item \textbf{Score\_In}: Faixa ótima 40-45, com 45 sendo melhor para PF
+\item \textbf{Score\_Out}: Faixa ótima 35-40, com 40 sendo o ponto ideal
+\item \textbf{Lucro\_Min}: 10.0 para melhor PF, 5.0 para mais trades
+\end{itemize}
+
+\textbf{Parâmetros Não-Críticos (baixo/zero impacto):}
+\begin{itemize}
+\item \textbf{Mult\_TP}: Impacto zero confirmado - pode ser qualquer valor 0.4-0.8
+\end{itemize}
+
+\subsubsection{Compensações Identificadas}
+
+\begin{itemize}
+\item \textbf{Score\_In 45 vs 40}: Score\_In=45 produz melhor PF (2.350 vs 2.247) mas menos trades (97 vs 109)
+\item \textbf{Lucro\_Min 10 vs 5}: Lucro\_Min=10 produz melhor PF mas menos trades
+\item \textbf{Score\_Out 40 vs 35-45}: Score\_Out=40 oferece o melhor equilíbrio entre PF e quantidade de trades
+\end{itemize}
+
+\subsection{Recomendações Finais para Produção}
+
+\subsubsection{Configuração Principal Recomendada}
+
+Para máxima eficiência e melhor Profit Factor:
+
+\begin{itemize}
+\item \textbf{Mult\_TP}: 0.4 (ou qualquer valor 0.4-0.8)
+\item \textbf{Lucro\_Min}: 10.0 R\$
+\item \textbf{Score\_In}: 45.0
+\item \textbf{Score\_Out}: 40.0
+\item \textbf{Grid\_Mult}: X12\_GRID (obrigatório)
+\item \textbf{Expectativa}: PF 2.350, R\$ 2237 lucro, 97 trades, 89.69\% taxa de acerto
+\end{itemize}
+
+\subsubsection{Configurações Alternativas}
+
+\textbf{Opção 1 - Mais Trades (PF ligeiramente menor):}
+\begin{itemize}
+\item Lucro\_Min: 5.0, Score\_In: 40.0, Score\_Out: 40.0
+\item Expectativa: PF 2.247, R\$ 1972 lucro, 109 trades
+\end{itemize}
+
+\textbf{Opção 2 - Maior Taxa de Acerto:}
+\begin{itemize}
+\item Score\_In: 45.0, Score\_Out: 45.0
+\item Expectativa: PF 2.177, R\$ 2026 lucro, 97 trades, 89.69\% taxa de acerto
+\end{itemize}
+
+\subsubsection{Configurações a Evitar Absolutamente}
+
+\begin{enumerate}
+\item \textbf{NUNCA usar X10\_GRID com Lucro\_Min $\geq$ 10.0} - PF < 1.35
+\item \textbf{NUNCA usar X15\_GRID} - Performance consistentemente inferior
+\item \textbf{Evitar Score\_Out < 20} - Saídas prematuras prejudicam PF
+\end{enumerate}
+
+\subsection{Limitações e Considerações}
+
+\begin{itemize}
+\item \textbf{Período de Teste}: Análise baseada em dados históricos específicos (até 15/12/2025)
+\item \textbf{Condições de Mercado}: Resultados podem variar em diferentes regimes de mercado
+\item \textbf{Overfitting}: A configuração ótima foi testada no mesmo período - validação em dados out-of-sample é recomendada
+\item \textbf{Horário de Operação}: Otimizações focaram no período 10:10-14:00 - outros horários podem requerer re-otimização
+\end{itemize}
+
+\subsection{Próximos Passos Recomendados}
+
+\begin{enumerate}
+\item \textbf{Validação Out-of-Sample}: Testar a configuração recomendada em período futuro não utilizado na otimização
+\item \textbf{Monitoramento Contínuo}: Acompanhar performance em produção e ajustar se necessário
+\item \textbf{Re-otimização Periódica}: Reavaliar parâmetros a cada 3-6 meses ou quando condições de mercado mudarem significativamente
+\item \textbf{Teste de Robustez}: Validar configuração em diferentes regimes de volatilidade e tendência
+\end{enumerate}
+
+\subsection{Conclusão Final}
+
+A análise abrangente de 556 combinações de parâmetros revelou padrões claros e consistentes:
+
+\begin{itemize}
+\item \textbf{Mult\_TP é irrelevante} - pode ser fixado em qualquer valor 0.4-0.8
+\item \textbf{X12\_GRID é obrigatório} - X10\_GRID e X15\_GRID devem ser evitados
+\item \textbf{Configuração ótima identificada}: Mult\_TP (qualquer), Lucro\_Min=10.0, Score\_In=45.0, Score\_Out=40.0, X12\_GRID
+\item \textbf{Padrões problemáticos claramente identificados} - evitar X10\_GRID+Lucro\_Min alto, X15\_GRID, Score\_Out baixo
+\end{itemize}
+
+A configuração recomendada demonstrou robustez através de múltiplos runs de otimização, apresentando Profit Factor de 2.350, lucro líquido de R\$ 2237 e taxa de acerto de 89.69\%, representando uma estratégia de alta qualidade focada em eficiência e preservação de capital.
+
+\end{document}

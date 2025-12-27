@@ -1,0 +1,21 @@
+entry_time,exit_time,entry_price,exit_price,type,volume,contracts,profit,reason,grid_type,duration_minutes,entry_date,entry_hour,entry_day_of_week,cumulative_profit
+2025-12-23 11:23:00,2025-12-23 11:39:00,162295.0,162565,SHORT,5,5,-270.0,Stop Loss - Dominância extrema de compra,VENDA,16.0,2025-12-23,11,Tuesday,-217.0
+2025-12-23 11:45:00,2025-12-23 11:51:00,162565.0,162865,LONG,1,1,60.0,Distância excessiva da entrada,COMPRA,6.0,2025-12-23,11,Tuesday,-157.0
+2025-12-23 15:06:00,2025-12-23 15:14:00,163135.0,162990,LONG,5,5,-145.0,Stop Loss - Dominância extrema de venda,COMPRA,8.0,2025-12-23,15,Tuesday,-302.0
+2025-12-23 15:28:00,2025-12-23 16:14:00,163120.0,163310,LONG,1,1,38.0,Distância excessiva da entrada,COMPRA,46.0,2025-12-23,15,Tuesday,-264.0
+2025-12-23 17:26:00,2025-12-23 17:50:00,163155.0,163135,LONG,2,2,-8.0,Limite de tempo operacional,COMPRA,24.0,2025-12-23,17,Tuesday,-272.0
+2025-12-26 11:48:00,2025-12-26 11:59:00,162767.5,162775,LONG,2,2,3.0,Stop Loss - Compra muito fraca,COMPRA,11.0,2025-12-26,11,Friday,-269.0
+2025-12-26 12:14:00,2025-12-26 12:18:00,163285.0,163320,LONG,3,3,21.0,Lucro para melhorar preço médio,COMPRA,4.0,2025-12-26,12,Friday,-248.0
+2025-12-26 12:20:00,2025-12-26 12:48:00,163232.5,163070,LONG,2,2,-65.0,Stop Loss - Compra muito fraca,COMPRA,28.0,2025-12-26,12,Friday,-313.0
+2025-12-26 12:54:00,2025-12-26 13:27:00,163025.0,162940,LONG,3,3,-51.0,Stop Loss - Compra muito fraca,COMPRA,33.0,2025-12-26,12,Friday,-364.0
+2025-12-26 13:47:00,2025-12-26 14:01:00,162827.5,162885,SHORT,2,2,-23.0,Stop Loss - Venda muito fraca,VENDA,14.0,2025-12-26,13,Friday,-387.0
+2025-12-26 14:06:00,2025-12-26 14:07:00,162935.0,163170,LONG,1,1,47.0,Distância excessiva da entrada,COMPRA,1.0,2025-12-26,14,Friday,-340.0
+2025-12-26 14:09:00,2025-12-26 14:39:00,163152.5,163270,LONG,2,2,47.0,Distância excessiva da entrada,COMPRA,30.0,2025-12-26,14,Friday,-293.0
+2025-12-26 14:41:00,2025-12-26 14:58:00,163227.5,163365,LONG,2,2,55.0,Distância excessiva da entrada,COMPRA,17.0,2025-12-26,14,Friday,-238.0
+2025-12-26 15:05:00,2025-12-26 15:41:00,163260.0,163295,LONG,3,3,21.0,Lucro para melhorar preço médio,COMPRA,36.0,2025-12-26,15,Friday,-217.0
+2025-12-26 15:43:00,2025-12-26 15:55:00,163255.0,163345,LONG,3,3,54.0,Distância excessiva da entrada,COMPRA,12.0,2025-12-26,15,Friday,-163.0
+2025-12-26 15:57:00,2025-12-26 16:11:00,163342.5,163480,LONG,2,2,55.0,Distância excessiva da entrada,COMPRA,14.0,2025-12-26,15,Friday,-108.0
+2025-12-26 16:20:00,2025-12-26 16:41:00,163430.0,163465,LONG,3,3,21.0,Lucro para melhorar preço médio,COMPRA,21.0,2025-12-26,16,Friday,-87.0
+2025-12-26 16:43:00,2025-12-26 17:15:00,163422.5,163505,LONG,2,2,33.0,Distância excessiva da entrada,COMPRA,32.0,2025-12-26,16,Friday,-54.0
+2025-12-26 17:20:00,2025-12-26 17:28:00,163575.0,163680,LONG,1,1,21.0,Distância excessiva da entrada,COMPRA,8.0,2025-12-26,17,Friday,-33.0
+2025-12-26 17:43:00,2025-12-26 17:50:00,163790.0,163805,LONG,2,2,6.0,Limite de tempo operacional,COMPRA,7.0,2025-12-26,17,Friday,-27.0
